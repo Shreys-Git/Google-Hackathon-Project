@@ -17,13 +17,6 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
 )
 
-@router.get("/debug")
-async def debug():
-    print("THis is a debug point")
-    x = 1 + 2
-    y = 3 / 2
-    return str(x+y)
-
 @router.get("/")
 async def initiate_transactions():
     kafka_config = kafka.kafka_config()
