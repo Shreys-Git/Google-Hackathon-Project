@@ -18,7 +18,7 @@ def produce(topic, config):
 
   # produces a sample message
   key = "key"
-  value = "value"
+  value = "This is my test message"
   producer.produce(topic, key=key, value=value)
   print(f"Produced message to topic {topic}: key = {key:12} value = {value:12}")
 
